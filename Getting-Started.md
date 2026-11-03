@@ -8,15 +8,15 @@ Make sure you have the following installed:
 - **npm** — `npm -v`
 - **Git**
 - **mkcert** — to create trusted local HTTPS certificates ([installation guide](https://github.com/FiloSottile/mkcert#installation))
-- **The GitSushi backend running locally** on `https://localhost:8443` — see the [backend repository](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-backend)
+- **The GitSushi backend running locally** on `https://localhost:8443` — see the [backend repository](https://github.com/Alexapop/F5-team-project-GitSushi-restaurant-backend)
 - An IDE of your choice (VS Code recommended) with the **Vue - Official** extension installed
 - **Chrome or Edge** — required for voice dictation in the profile form (Web Speech API)
 
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-frontend.git
-cd project-p5-digital-academy-team1-restaurant-frontend
+git clone https://github.com/Alexapop/F5-team-project-GitSushi-restaurant-frontend.git
+cd F5-team-project-GitSushi-restaurant-frontend
 ```
 
 > If you are a team member, clone **your fork** instead and add the team repository as `upstream` — see [Git Workflow](Git-Workflow).
@@ -36,7 +36,7 @@ Visual Studio/                      # (or any parent folder)
 ├── certs/
 │   ├── localhost+2.pem
 │   └── localhost+2-key.pem
-└── project-p5-digital-academy-team1-restaurant-frontend/
+└── F5-team-project-GitSushi-restaurant-frontend/
 ```
 
 ```bash

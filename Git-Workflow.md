@@ -18,9 +18,9 @@ gitGraph
 ## Initial setup (once)
 
 ```bash
-git clone https://github.com/<github-user>/project-p5-digital-academy-team1-restaurant-frontend.git
-cd project-p5-digital-academy-team1-restaurant-frontend
-git remote add upstream https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-frontend.git
+git clone https://github.com/<github-user>/F5-team-project-GitSushi-restaurant-frontend.git
+cd F5-team-project-GitSushi-restaurant-frontend
+git remote add upstream https://github.com/Alexapop/F5-team-project-GitSushi-restaurant-frontend.git
 git checkout dev
 ```
 

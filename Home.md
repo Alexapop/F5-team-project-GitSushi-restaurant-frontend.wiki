@@ -1,6 +1,6 @@
 # GitSushi Frontend Wiki
 
-Welcome to the documentation of the **GitSushi Restaurant frontend**, a Vue 3 Single Page Application that consumes the [GitSushi REST API](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-backend).
+Welcome to the documentation of the **GitSushi Restaurant frontend**, a Vue 3 Single Page Application that consumes the [GitSushi REST API](https://github.com/Alexapop/F5-team-project-GitSushi-restaurant-backend).
 
 | Page | What you will find |
 |---|---|
